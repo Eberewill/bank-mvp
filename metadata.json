@@ -1,0 +1,7 @@
+{
+  "name": "AuraBank MVP",
+  "description": "A high-fidelity AI-powered banking dashboard featuring financial insights, transaction tracking, and real-time spending analytics powered by Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
